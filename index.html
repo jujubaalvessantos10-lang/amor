@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosso Amor</title>
+<style>
+    /* Reset */
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Montserrat',sans-serif;}
+    body{background:#ffe6f0;color:#333;}
+    /* Header */
+    header{text-align:center;padding:50px 20px;background:linear-gradient(135deg,#5a1325,#3b0529);color:white;}
+    header h1{font-size:3rem;margin-bottom:10px;}
+    header p{font-size:1.2rem;}
+    /* Carrossel */
+    .carousel{position:relative;max-width:800px;margin:40px auto;overflow:hidden;border-radius:15px;box-shadow:0 8px 20px rgba(0,0,0,0.3);}
+    .slides{position:relative;}
+    .slide{display:none;position:relative;}
+    .slide.active{display:block;}
+    .slide img{width:100%;border-radius:15px;}
+    .caption{position:absolute;bottom:20px;left:30px;color:rgb(240, 236, 236);background:rgba(0,0,0,0.5);padding:10px 20px;border-radius:10px;font-size:1.2rem;}
+    .carousel button{position:absolute;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.5);color:white;border:none;padding:10px 15px;cursor:pointer;border-radius:50%;font-size:1.5rem;}
+    .carousel .prev{left:10px;}
+    .carousel .next{right:10px;}
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;max-width:1200px;margin:50px auto;padding:0 20px;}
+    .card{background:white;border-radius:15px;overflow:hidden;box-shadow:0 6px 15px rgba(0,0,0,0.2);transition:transform 0.3s;}
+    .card:hover{transform:translateY(-5px);}
+    .card img{width:100%;display:block;}
+    .card h3{margin:15px;font-size:1.5rem;color:#760d27;}
+    .card p{margin:0 15px 15px;color:#666;font-style:italic;}
+    /* Gallery */
+    .gallery{max-width:1200px;margin:50px auto;padding:0 20px;text-align:center;}
+    .gallery h2{margin-bottom:20px;font-size:2rem;color:#b5153d;}
+    .photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;}
+    .photos img{width:100%;border-radius:15px;transition:transform 0.3s;cursor:pointer;}
+    .photos img:hover{transform:scale(1.05);}
+    /* Footer */
+    footer{background:#ff3366;color:white;text-align:center;padding:30px 20px;}
+    footer .social a{margin:0 10px;color:white;text-decoration:none;transition:color 0.3s;}
+    footer .social a:hover{color:#ff99cc;}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Leandro & Julia</h1>
+    <p>Momentos inesquecíveis juntos</p>
+</header>
+
+<!-- Carrossel -->
+<section class="carousel">
+    <div class="slides">
+        <div class="slide active">
+            <img src="img/de46f01c-fd6f-4afc-b086-37cce535eb08.jpg" alt="Amor 1">
+            <div class="caption">“Cada momento contigo é inesquecível.”</div>
+        </div>
+        <div class="slide">
+            <img src="img/9c4b003b-4357-49ad-b29f-195acb18bf4e.jpg" alt="Amor 2">
+            <div class="caption">“Você é meu lugar favorito no mundo.”</div>
+        </div>
+        <div class="slide">
+            <img src="img/47c85998-adfe-46c2-aedf-9b92d9124bc9.jpg" alt="Amor 3">
+            <div class="caption">“Eternizando nosso Amor.”</div>
+        </div>
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</section>
+
+<!-- Cartões -->
+<section class="cards">
+    <div class="card">
+        <img src="img/05491b0e-49df-497b-b275-23a7d89de70f.jpg" alt="Memória 1">
+        
+        <p>“Desde aquele dia, você conquistou meu coração.”</p>
+    </div>
+    <div class="card">
+        <img src="img/9b4e50f7-79b2-41a5-b82f-ab4b6b676bbe.jpg" alt="Memória 2">
+        
+        <p>“Momentos que vamos guardar para sempre.”</p>
+    </div>
+    <div class="card">
+        <img src="img/97d31f33-9335-48c7-959e-f348605fbc4c.jpg" alt="Memória 3">
+        
+        <p>“Um instante que mudou tudo em nossas vidas.”</p>
+    </div>
+    <div class="card">
+        <img src="img/1592a30e-d77f-42ab-8c01-1b3e3728266c.jpg" alt="Memória 4">
+    
+        <p>“Cada risada e abraço tornam nosso amor mais forte.”</p>
+    </div>
+</section>
+
+<!-- Galeria -->
+<section class="gallery">
+    <h2>Nossas Fotos</h2>
+    <div class="photos">
+        <img src="img/eff03592-3611-441e-bada-e9758f3d7dc7.jpg" alt="Foto 1">
+        <img src="img/a15b30ec-dea9-4bfd-a6e9-6cc0efabd705.jpg" alt="Foto 2">
+        <img src="img/9e0e504c-ea45-454a-9b65-662e4db645fe.jpg" alt="Foto 3">
+        <img src="img/992ce677-dd50-4e2c-844a-ace15e06b3c2.jpg" alt="Foto 4">
+        <img src="img/97b2bf2e-f207-43f5-9c13-eb4c0e9d0ca4.jpg" alt="Foto 5">
+        <img src="img/5c3f6c59-23f7-468d-b678-6ca8462d510a.jpg" alt="Foto 6">
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2025 Nosso Amor. Todos os direitos reservados.</p>
+    <div class="social">
+        <a href="#">Instagram</a>
+        <a href="#">Facebook</a>
+        <a href="#">Pinterest</a>
+    </div>
+</footer>
+
+<script>
+    // Carrossel
+    const slides = document.querySelectorAll('.slide');
+    const nextBtn = document.querySelector('.next');
+    const prevBtn = document.querySelector('.prev');
+    let currentSlide = 0;
+
+    function showSlide(index){
+        slides.forEach((slide,i)=>{slide.classList.remove('active');if(i===index)slide.classList.add('active');});
+    }
+
+    nextBtn.addEventListener('click',()=>{currentSlide=(currentSlide+1)%slides.length;showSlide(currentSlide);});
+    prevBtn.addEventListener('click',()=>{currentSlide=(currentSlide-1+slides.length)%slides.length;showSlide(currentSlide);});
+
+    setInterval(()=>{currentSlide=(currentSlide+1)%slides.length;showSlide(currentSlide);},5000);
+</script>
+
+</body>
+</html>
